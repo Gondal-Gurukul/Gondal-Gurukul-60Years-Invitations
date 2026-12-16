@@ -35,7 +35,13 @@ section{position:relative;max-width:760px;margin:auto;padding:46px 18px}
 .gc{position:relative;z-index:2;padding:24px;transition:opacity .7s}
 #gate.go .gc{opacity:0}
 .gl{width:128px;height:128px;border-radius:50%;background:#fff;padding:6px;margin:0 auto 18px;box-shadow:0 0 50px #f4c64e99;animation:fl 3s ease-in-out infinite}
-.gc h1{font-size:clamp(2.4rem,11vw,3.8rem);line-height:1.05;margin:6px 0 24px}
+.gc h1{
+    font-size:clamp(2.4rem,11vw,3.8rem);
+    line-height:1.2;
+    padding-bottom:0.12em;
+    margin:6px 0 24px;
+    overflow:visible;
+}
 .gc p{letter-spacing:.14em;text-transform:uppercase;font-size:.95rem}
 #open{font:700 21px "Cormorant Garamond",serif;background:var(--gold);color:var(--plum);border:0;border-radius:99px;padding:14px 34px;cursor:pointer;animation:pulse 2s infinite}
 #open:focus-visible,#mu:focus-visible{outline:3px solid #fff;outline-offset:3px}
